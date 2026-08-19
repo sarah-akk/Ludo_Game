@@ -80,11 +80,18 @@ This makes AI players more strategic and adaptive, improving the single-player e
 
 ## Running the Game
 
-To start the game, navigate to the `src` directory and run the following command in the terminal:
+### Prerequisites
+If you are on Linux, make sure you have SDL2, SDL2_image & SDL2_mixer development libraries installed (they are needed by PyGame)
+
+### Running
+
+To start the game, navigate to the repository directory and run the following command in the terminal:
 
 ```bash
-cd src
-python main.py
+python -m venv .venv
+source ./.venv/bin/activate.fish
+pip install -r requirements.txt
+python src/main.py
 ```
 
 ## Winning Condition
@@ -94,4 +101,3 @@ python main.py
 
 
 This implementation captures the essence of Ludo while introducing strategic AI elements like capture mechanics, movement validation, and **expectiminimax-based decision-making**. Have fun playing! 🎲😃
-
